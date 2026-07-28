@@ -1,0 +1,7 @@
+runtime:
+  python: "3.9"
+  mode: "operator"
+  boundaries:
+    - automation_read
+    - automation_validate
+    - automation_update
